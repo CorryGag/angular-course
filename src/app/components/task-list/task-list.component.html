@@ -1,12 +1,9 @@
 <h2>Список завдань</h2>
-<app-task-item
-  [task]="myTasks[0]"
-  (taskDeleted)="deleteTask($event)"
->
-</app-task-item>
-
-<app-task-item
-  [task]="myTasks[1]"
-  (taskDeleted)="deleteTask($event)"
->
-</app-task-item>
+@for(task of myTasks; track task.id; let index = $index) {
+  <app-task-item
+    [task]="task"
+    (taskDeleted)="deleteTask($event)" 
+  ></app-task-item>
+} @empty {
+  <p>Завдання відсутні</p>
+}

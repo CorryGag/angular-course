@@ -1,6 +1,6 @@
 <div class="task-item">
     <h3>{{ task.title }}</h3>
-    <p *ngIf="task.description"><strong>Опис:</strong> {{ task.description }}</p>
+    <p @if="task.description"><strong>Опис:</strong> {{ task.description }}</p>
     <p><strong>Виконавець:</strong> {{ task.assignee }}</p>
     <p><strong>Дата виконання:</strong> {{ task.dueDate }}</p>
     <button (click)="deleteTask(task.id)">Видалити</button>
