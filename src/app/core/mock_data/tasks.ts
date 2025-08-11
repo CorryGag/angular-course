@@ -6,7 +6,7 @@ export const tasks: Task[] = [
     id: 0,
     title: 'Встановити Angular',
     assignee: 'Роман',
-    dueDate: '14.02.2025',
+    dueDate: new Date('2025-02-14'),
     status: TaskStatus.DONE
   },
   {
@@ -14,7 +14,7 @@ export const tasks: Task[] = [
     title: 'Ознайомитися з компонентами',
     description: 'Ознайомитися з компонентами та оглянути взаємодію між ними',
     assignee: 'Роман',
-    dueDate: '15.02.2025',
+    dueDate: new Date('2025-02-15'),
     status: TaskStatus.IN_PROGRESS
   },
   {
@@ -22,7 +22,7 @@ export const tasks: Task[] = [
     title: 'Ознайомитися з Control Flow',
     description: 'Ознайомитися з старим і новим підходом до Control Flow',
     assignee: 'Роман',
-    dueDate: '25.02.2025',
+    dueDate: new Date('2025-02-25'),
     status: TaskStatus.IN_PROGRESS
   },
 ];

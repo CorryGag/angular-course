@@ -47,15 +47,28 @@ option {
 }
 
 button {
-  background-color: #ff4d4d;
   color: white;
   border: none;
   padding: 5px 10px;
   cursor: pointer;
   border-radius: 3px;
   margin-top: 10px;
+  margin-right: 10px;
 
-  &:hover {
-    background-color: #cc0000;
+  &.edit {
+    background-color: #4d5cff;
+
+    &:hover {
+      background-color: #3843bc;
+    }
   }
+
+  &.delete {
+    background-color: #ff4d4d;
+
+    &:hover {
+      background-color: #cc0000;
+    }
+  }
+
 }
